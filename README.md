@@ -1,4 +1,11 @@
-## Hi there 👋
+[![Typing SVG](https://readme-typing-svg.demolab.com/?size=35&width=1000&center=true&vCenter=true&color=d10202&lines=Bem+vindo+ao+meu+Github!;Me+chamo+Matheus+Martins)](https://git.io/typing-svg)
+
+---
+<div align="center">
+<Strong>Estudante de Engenharia de Software | 7° Semestre</Strong>
+</div>
+
+
 
 <!--
 **D3k3/D3k3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
